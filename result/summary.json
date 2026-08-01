@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "runId": "run-012",
+  "status": "route_failed",
+  "artifactScore": null,
+  "resolved": false,
+  "durationSeconds": 1200.5,
+  "timeoutSeconds": 1200,
+  "effort": "medium",
+  "probeCount": null,
+  "operationCount": null,
+  "note": "No candidate artifact was produced; no model score is attributed."
+}
