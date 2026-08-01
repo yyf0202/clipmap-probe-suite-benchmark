@@ -1,0 +1,9 @@
+{
+  "name": "clipmap-probe-suite-benchmark-v9",
+  "version": "9.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node --check probes.js && node --check test.js",
+    "test": "npm run build && node test.js"
+  }
+}

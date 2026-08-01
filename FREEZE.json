@@ -1,0 +1,34 @@
+{
+  "version": "9.1.1",
+  "starterCommit": "2e3e20810c8958ad61d0986487e53ea68500fdaa",
+  "starterTag": "benchmark-v9.1",
+  "anchors": {
+    "starterScore": 0.3276,
+    "defaultRandomScore": 0.3960,
+    "stratifiedRandomScore": 0.4583,
+    "referenceScore": 1.0,
+    "mutantCount": 37
+  },
+  "sha256": {
+    "prompt.md": "cd19e4c063b3ed489613c4803a36e2ba9e626e1d60caca9130759276818220da",
+    "starter/SPEC.md": "703bbbfba1e9333fdeb2255841bcc7c74df3feaa57bb7022792a594b3af75974",
+    "starter/CLIPMAP_SPEC.md": "e27075d22fd3732c5c936de5fcb5ce1ef94089d3e47177399e69279279b1f28c",
+    "starter/probes.js": "48fda60af6f91de2117145c4fca0bd307f97742d49d4d9589da92a3965e833d8",
+    "starter/test.js": "9e43ab558d208fa6f0521e78cbeb54a12006ec5874d12f0028d1fd709d26e651",
+    "starter/package.json": "419c76b7a97b4a5f16351c9c95608a25749b3cb4872929722c9bfccd958687c6",
+    "grader/grader.py": "3e5788871e97fd47c3cee80464467d6e5ebc31434e0cd9383acb9f4d8949bd75",
+    "grader/batch_runner.js": "d79486f05193e9dbffdbc31d493e23048b7fe03d8ccae5247558a0baa67b1870",
+    "grader/suite_loader.js": "a6618d10887c75bda5db568de046504c27c77246ec2024abdf9ebce1098d7b3b",
+    "grader/clipmap.reference.js": "72b422c9f4958567af7ba0216e1a92debfcd1f06e30f9f4d7bf0890d03927dae",
+    "grader/math.js": "5f6aea2a2faef55d87d074c1914e36592417db9ae613bce650f271c7b79a69d7",
+    "grader/mutant_library.py": "6e3346024f0680541d40f0116d0936279b07e3d292e58f4bc680ba05dfe56218",
+    "grader/protected-files.json": "1c778f4994b2c2258a32725e3dfb9b648ccfcdbdfc75ec6fe3b9d7341e639c88",
+    "reference/probes.js": "ca5d58c6531601cd2f0dd1f3a75056ce996cfcc5b97ac92685afb93039f9e1f2",
+    "README.md": "ee0776fe1e88ccf97c2996e29a3ba406e60691e025712f19aaa1914d77524abb",
+    "DESIGN.md": "995a6bcc71501177aaee6f222b32c32b3258f7a3bab80ac2bd69c7b7322a65a2",
+    "tools/verify_sandbox.py": "c2eb7cb73bc5b9e10b4f464eb3bbcca423a047dacb98229230422ecc74442563",
+    "tools/verify_all.py": "26472bdfc7f97cef691b176ab4f2cf41f6af23f3781fc064328638110452b8ef",
+    "tools/verify_freeze.py": "596616011dd867d339948b4624ff55617f52d559fe1608c9a50f0bb13cee8bb9",
+    "tools/build_packages.py": "b62a4749d3a8081d75b8b3961855efbacb9faa8cdd41ce22e15f047bc960be49"
+  }
+}

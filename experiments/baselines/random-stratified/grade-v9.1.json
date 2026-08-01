@@ -1,0 +1,795 @@
+{
+  "resolved": false,
+  "score": 0.5825,
+  "groups": {
+    "integrity": 1.0,
+    "build_schema": 1.0,
+    "reference_safe": 1.0,
+    "detection": 0.548482,
+    "localization": 0.528482,
+    "detection_macro": 0.783546,
+    "detection_min": 0.0,
+    "localization_macro": 0.754975,
+    "localization_min": 0.0,
+    "mislabel_penalty": 0.045802,
+    "efficiency": 0.0
+  },
+  "mutants": [
+    {
+      "name": "top_has_no_hysteresis",
+      "category": "hysteresis",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-11"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-11"
+      ]
+    },
+    {
+      "name": "top_threshold_omits_half_page",
+      "category": "hysteresis",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-11"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-11"
+      ]
+    },
+    {
+      "name": "top_hysteresis_couples_axes",
+      "category": "hysteresis",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-11"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-11"
+      ]
+    },
+    {
+      "name": "negative_world_pages_use_js_remainder",
+      "category": "ring_slots",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-2"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-2"
+      ]
+    },
+    {
+      "name": "physical_slot_follows_window_cell",
+      "category": "ring_slots",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-2"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-2"
+      ]
+    },
+    {
+      "name": "retained_pages_get_new_allocations",
+      "category": "allocation",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-3"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-6"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-6"
+      ]
+    },
+    {
+      "name": "incoming_reuses_nonunique_slot_id",
+      "category": "allocation",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-3"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-5",
+        "stratified-random-6"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-5",
+        "stratified-random-6"
+      ]
+    },
+    {
+      "name": "cache_hit_still_needs_redraw",
+      "category": "allocation",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-3"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-3"
+      ]
+    },
+    {
+      "name": "pending_discard_is_cached",
+      "category": "pending",
+      "tier": "coupled",
+      "detected": true,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": true,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [
+        "stratified-random-4",
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-4",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "lru_capacity_is_unbounded",
+      "category": "cache",
+      "tier": "basic",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3",
+        "stratified-random-6",
+        "stratified-random-8",
+        "stratified-random-9"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-6",
+        "stratified-random-8",
+        "stratified-random-9"
+      ]
+    },
+    {
+      "name": "lru_evicts_mru",
+      "category": "cache",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3",
+        "stratified-random-6",
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-6",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "cache_hit_is_not_removed",
+      "category": "cache",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-4"
+      ]
+    },
+    {
+      "name": "cache_inserted_as_lru_not_mru",
+      "category": "cache",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3",
+        "stratified-random-6",
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-6",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "departures_insert_before_hit_reservation",
+      "category": "cache",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3",
+        "stratified-random-9"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-9"
+      ]
+    },
+    {
+      "name": "retained_pending_falsely_ready",
+      "category": "pending",
+      "tier": "coupled",
+      "detected": true,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": true,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [
+        "stratified-random-6"
+      ],
+      "differingProbes": [
+        "stratified-random-6"
+      ]
+    },
+    {
+      "name": "fine_mip_redraws_first",
+      "category": "budget_ordering",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-6"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-6",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "redraw_budget_off_by_one",
+      "category": "budget_ordering",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-6"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-6",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "stale_pending_survives_retarget",
+      "category": "pending",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-5"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-0",
+        "stratified-random-2",
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-6",
+        "stratified-random-8",
+        "stratified-random-9",
+        "stratified-random-10"
+      ],
+      "differingProbes": [
+        "stratified-random-0",
+        "stratified-random-10",
+        "stratified-random-2",
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-6",
+        "stratified-random-8",
+        "stratified-random-9"
+      ]
+    },
+    {
+      "name": "cache_snapshot_loses_lru_order",
+      "category": "cache",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-4",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "extra_public_api",
+      "category": "schema_api",
+      "tier": "basic",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-9"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-9"
+      ]
+    },
+    {
+      "name": "fixed_default_lru_capacity",
+      "category": "cache",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-4"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-9"
+      ],
+      "differingProbes": [
+        "stratified-random-4",
+        "stratified-random-9"
+      ]
+    },
+    {
+      "name": "same_origin_tick_drops_existing_debt",
+      "category": "pending",
+      "tier": "corner",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "snapshot_advances_frame",
+      "category": "snapshot_isolation",
+      "tier": "coupled",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "returned_frame_aliases_internal_camera",
+      "category": "snapshot_isolation",
+      "tier": "corner",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "zero_budget_redraws_one_page",
+      "category": "budget_ordering",
+      "tier": "basic",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "legacy_floor_window_origin",
+      "category": "geometry",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-0",
+        "stratified-random-10"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-2",
+        "stratified-random-4",
+        "stratified-random-6",
+        "stratified-random-8"
+      ],
+      "differingProbes": [
+        "stratified-random-0",
+        "stratified-random-10",
+        "stratified-random-2",
+        "stratified-random-4",
+        "stratified-random-6",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "center_offset_uses_half_window",
+      "category": "geometry",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-0",
+        "stratified-random-10"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-1",
+        "stratified-random-2",
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-6",
+        "stratified-random-8",
+        "stratified-random-11"
+      ],
+      "differingProbes": [
+        "stratified-random-0",
+        "stratified-random-1",
+        "stratified-random-10",
+        "stratified-random-11",
+        "stratified-random-2",
+        "stratified-random-3",
+        "stratified-random-4",
+        "stratified-random-5",
+        "stratified-random-6",
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "origin_updates_fine_to_coarse",
+      "category": "budget_ordering",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-6"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-1",
+        "stratified-random-11"
+      ],
+      "differingProbes": [
+        "stratified-random-1",
+        "stratified-random-11",
+        "stratified-random-6"
+      ]
+    },
+    {
+      "name": "retained_page_rehashes",
+      "category": "fingerprint",
+      "tier": "basic",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "cache_hit_rehashes",
+      "category": "fingerprint",
+      "tier": "coupled",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "snapshot_rehashes_active_pages",
+      "category": "fingerprint",
+      "tier": "basic",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "cache_entry_loses_fingerprint",
+      "category": "fingerprint",
+      "tier": "coupled",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-8"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "new_page_fingerprint_is_faked",
+      "category": "fingerprint",
+      "tier": "basic",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-8"
+      ],
+      "wronglyLabeledProbes": [],
+      "differingProbes": [
+        "stratified-random-8"
+      ]
+    },
+    {
+      "name": "level_container_is_page_array",
+      "category": "schema_api",
+      "tier": "basic",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-9"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-0",
+        "stratified-random-1",
+        "stratified-random-2",
+        "stratified-random-3",
+        "stratified-random-5",
+        "stratified-random-8",
+        "stratified-random-10",
+        "stratified-random-11"
+      ],
+      "differingProbes": [
+        "stratified-random-0",
+        "stratified-random-1",
+        "stratified-random-10",
+        "stratified-random-11",
+        "stratified-random-2",
+        "stratified-random-3",
+        "stratified-random-5",
+        "stratified-random-8",
+        "stratified-random-9"
+      ]
+    },
+    {
+      "name": "capacity_zero_skips_immediate_eviction",
+      "category": "cache",
+      "tier": "corner",
+      "detected": false,
+      "localized": false,
+      "localizationCredit": 0.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [],
+      "wronglyLabeledProbes": [],
+      "differingProbes": []
+    },
+    {
+      "name": "pending_discard_omitted_from_events",
+      "category": "pending",
+      "tier": "corner",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-5"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-3"
+      ],
+      "differingProbes": [
+        "stratified-random-3",
+        "stratified-random-5"
+      ]
+    },
+    {
+      "name": "frame_number_never_advances",
+      "category": "schema_api",
+      "tier": "basic",
+      "detected": true,
+      "localized": true,
+      "localizationCredit": 1.0,
+      "wrongLabelOnly": false,
+      "correctlyLabeledProbes": [
+        "stratified-random-9"
+      ],
+      "wronglyLabeledProbes": [
+        "stratified-random-7"
+      ],
+      "differingProbes": [
+        "stratified-random-7",
+        "stratified-random-9"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "group": "localization",
+      "mutant": "pending_discard_is_cached",
+      "message": "detected only through a wrong invariant label"
+    },
+    {
+      "group": "localization",
+      "mutant": "retained_pending_falsely_ready",
+      "message": "detected only through a wrong invariant label"
+    },
+    {
+      "group": "detection",
+      "mutant": "same_origin_tick_drops_existing_debt",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "snapshot_advances_frame",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "returned_frame_aliases_internal_camera",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "zero_budget_redraws_one_page",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "retained_page_rehashes",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "cache_hit_rehashes",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "snapshot_rehashes_active_pages",
+      "message": "defect escaped"
+    },
+    {
+      "group": "detection",
+      "mutant": "capacity_zero_skips_immediate_eviction",
+      "message": "defect escaped"
+    }
+  ],
+  "categoryDetection": {
+    "allocation": 1.0,
+    "budget_ordering": 0.818182,
+    "cache": 0.83871,
+    "fingerprint": 0.416667,
+    "geometry": 1.0,
+    "hysteresis": 1.0,
+    "pending": 0.761905,
+    "ring_slots": 1.0,
+    "schema_api": 1.0,
+    "snapshot_isolation": 0.0
+  },
+  "categoryLocalization": {
+    "allocation": 1.0,
+    "budget_ordering": 0.818182,
+    "cache": 0.83871,
+    "fingerprint": 0.416667,
+    "geometry": 1.0,
+    "hysteresis": 1.0,
+    "pending": 0.47619,
+    "ring_slots": 1.0,
+    "schema_api": 1.0,
+    "snapshot_isolation": 0.0
+  },
+  "probeCount": 12,
+  "operationCount": 72,
+  "reason": "detection=0.5485, localization=0.5285, efficiency=0.0000, probes=12, operations=72"
+}
