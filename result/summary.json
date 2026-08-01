@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "runId": "run-013",
+  "status": "completed",
+  "artifactScore": 0.6631,
+  "resolved": false,
+  "durationSeconds": 890.2,
+  "timeoutSeconds": 1200,
+  "effort": "medium",
+  "probeCount": 12,
+  "operationCount": 40
+}
